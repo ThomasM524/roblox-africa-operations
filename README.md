@@ -22,6 +22,9 @@ insights through an interactive Power BI dashboard.
 4. **Power BI Dashboard** — Connected to MySQL and built a multi-page interactive 
    dashboard for stakeholder reporting.
 
+   ## Entity-Relationship Diagram
+![ER Diagram](docs/ER_diagram.png)
+
 ## Challenges & Decisions
 - **SQLAlchemy connection string failures**: Special characters in the MySQL 
   password broke the connection string. Resolved by URL-encoding credentials before 
